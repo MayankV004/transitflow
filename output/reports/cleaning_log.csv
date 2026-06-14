@@ -1,0 +1,6 @@
+Step,Records_Before,Records_After,Records_Changed,Method
+Raw data loaded,2000,2000,0,—
+Missing values handled,2000,2000,0,Median/Mode imputation + Drop
+Duplicates removed,2000,2000,0,drop_duplicates + first occurrence
+Outliers capped,2000,2000,0,IQR capping
+Logical checks,2000,2000,0,Negative to zero

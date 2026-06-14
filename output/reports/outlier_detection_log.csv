@@ -1,0 +1,2 @@
+Column,Outliers_Capped,Lower_Bound,Upper_Bound
+event_attendance_est,393,-3000.0,5000.0

@@ -1,0 +1,39 @@
+Category,File
+Cleaned Data,cleaned\clustered_data.csv
+Cleaned Data,cleaned\df_with_clusters.pkl
+Cleaned Data,cleaned\hourly_delay_timeseries.csv
+Cleaned Data,cleaned\pca_transformed_data.pkl
+Cleaned Data,cleaned\raw_loaded.pkl
+Cleaned Data,cleaned\transport_delays_cleaned.csv
+Cleaned Data,cleaned\transport_delays_cleaned.pkl
+Cleaned Data,cleaned\transport_delays_transformed.csv
+Cleaned Data,cleaned\transport_delays_transformed.pkl
+Models,models\delay_network_graph.pkl
+Models,models\kmeans_model.pkl
+Models,models\lstm_model_fallback.pkl
+Models,models\lstm_normalization_params.pkl
+Models,models\model_logistic_regression.pkl
+Models,models\model_random_forest.pkl
+Models,models\pca_model.pkl
+Plots,plots\04_1_arrival_delay_hist.png
+Plots,plots\04_2_correlation_heatmap.png
+Plots,plots\05_pca_scree_plot.png
+Plots,plots\06_kmeans_clusters.png
+Plots,plots\06_kmeans_elbow.png
+Plots,plots\07_cm_logistic_regression.png
+Plots,plots\07_cm_random_forest.png
+Plots,plots\07_roc_comparison.png
+Plots,plots\08_forecast_plot.png
+Plots,plots\comprehensive_delay_dashboard.png
+Plots,plots\interactive_delay_network.html
+Reports,reports\cleaning_log.csv
+Reports,reports\data_profile.csv
+Reports,reports\delay_propagation_edges.csv
+Reports,reports\missing_value_summary.csv
+Reports,reports\outlier_detection_log.csv
+Reports,reports\powerbi_hourly_patterns.csv
+Reports,reports\powerbi_overall_summary.csv
+Reports,reports\powerbi_station_rankings.csv
+Reports,reports\powerbi_transformed_full.csv
+Reports,reports\scaling_parameters.csv
+Reports,reports\station_network_metrics.csv
